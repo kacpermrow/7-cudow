@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Kacper Saganowski">
+    <meta name="keywords" content="cuda, świata, świat, ankieta">
+    <meta name="description" content="Ankieta o siedmiu cudach świata">
+    <title>Ankieta</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="menus" id="menu1">
+        Podstrony:<br>
+            <a href="index.html">Strona Główna</a>
+             | <a href="ancient.html">Starożytne cuda świata</a>
+             | <a href="new.html">Nowe cuda świata</a>
+             | <a href="form.html">Ankieta</a>
+             | <a href="links.html">Linki</a>
+    </div>
+    <div class="menus" id="menu2">
+        Podstrony:
+        <ul>
+            <li><a href="index.html">Strona Główna</a></li>
+            <li><a href="ancient.html">Starożytne cuda świata</a></li>
+            <li><a href="new.html">Nowe cuda świata</a></li>
+            <li><a href="form.html">Ankieta</a></li>
+            <li><a href="links.html">Linki</a></li>
+        </ul>
+    </div>
+    <div class="menus" id="menu3">
+        Sekcje:
+        <ol>
+            <li><a href="#logo">Góra</a></li>
+            <li><a href="#form">Formularz</a></li>
+        </ol>
+    </div>
+    <div id="logo">
+        7 cudów świata - Ankieta
+        <img id="logo_zdjecie" src="img/ziemia.webp" alt="Ziemia">
+    </div>
+    <form id="form">
+        1. Który ze starożytnych cudów spodobał Ci się najbardziej?<br>
+        <input type="radio" id="piramida" name="starozytne" value="piramida"><label for="piramida">Piramida Cheopsa w Gizie</label><br>
+        <input type="radio" id="ogrody" name="starozytne" value="ogrody"><label for="ogrody">Wiszące ogrody Semiramidy</label><br>
+        <input type="radio" id="swiatynia" name="starozytne" value="swiatynia"><label for="swiatynia">Świątynia Artemidy w Efezie</label><br>
+        <input type="radio" id="posag_zeusa" name="starozytne" value="posag_zeusa"><label for="posag_zeusa">Posąg Zeusa w Olimpii</label><br>
+        <input type="radio" id="mauzoleum" name="starozytne" value="mauzoleum"><label for="mauzoleum">Mauzoleum w Halikarnasie</label><br>
+        <input type="radio" id="kolos" name="starozytne" value="kolos"><label for="kolos">Kolos Rodyjski</label><br>
+        <input type="radio" id="latarnia" name="starozytne" value="latarnia"><label for="latarnia">Latarnia morska na Faros</label><br>
+        2. Który z nowych cudów spodobał Ci się najbardziej?<br>
+        <input type="radio" id="machu" name="nowe" value="machu"><label for="machu">Machu Picchu</label><br>
+        <input type="radio" id="Petra" name="nowe" value="Petra"><label for="Petra">Petra</label><br>
+        <input type="radio" id="taj_mahal" name="nowe" value="taj_mahal"><label for="taj_mahal">Tadź Mahal</label><br>
+        <input type="radio" id="chichen" name="nowe" value="chichen"><label for="chichen">Chichén Itzá</label><br>
+        <input type="radio" id="koloseum" name="nowe" value="koloseum"><label for="koloseum">Koloseum</label><br>
+        <input type="radio" id="chrystus" name="nowe" value="chrystus"><label for="chrystus">Pomnik Chrystusa Odkupiciela</label><br>
+        <input type="radio" id="mur" name="nowe" value="mur"><label for="mur">Wielki Mur Chiński</label><br>
+       <label for="ocena_opisy">3. Na ile oceniasz opisy na stronie? (0-10)</label>
+       <input type="range" id="ocena_opisy" name="ocena_opisy" min="0" max="10"><br>
+       <label for="ocena_zdjecia">4. Na ile oceniasz zdjęcia na stronie? (0-10)</label>
+       <input type="range" id="ocena_zdjecia" name="ocena_zdjecia" min="0" max="10"><br>
+       <input type="submit" value="Wyślij">
+       <input type="reset" value="Wyczyść">
+    </form>
+    <br>
+
+    <footer>
+        Kacper Saganowski 2tb<br><br>
+        <a href="#logo">Na górę</a>
+    </footer>
+</body>
+</html>
